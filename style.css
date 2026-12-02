@@ -58,6 +58,53 @@ header nav img {
 
 }
 
+.dropdown {
+    position: relative;
+    color: var(--color-enlaces);
+}
+
+.dropdown-toggle {
+    background-color: transparent;
+    border: none;
+    color: var(--color-texto-2);
+    cursor: pointer;
+    font: inherit;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    background-color: var(--color-oscuro);
+    border-radius: 8px;
+    z-index: 1000;
+}
+
+.dropdown-menu li {
+    background-color: var(--color-oscuro);
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 10px;
+    color: var(--color-texto-2);
+    text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+    background-color: var(--color-principal);
+    border-radius: 5px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
 /*main---------------------------------------*/
 main {
     padding-top: 1rem;
@@ -223,7 +270,7 @@ section h3 {
     font-size: 0.85rem;
 }
 
-.proyectos-container details details details details summary{
+.proyectos-container details details details details summary {
     background-color: var(--color-oscuro);
     color: var(--color-claro);
 }
