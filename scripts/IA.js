@@ -6,7 +6,7 @@ const proyectosIA = [
         categoria: "Entregables Moodle",
         tipo: "Entregable",
         semana: "Semana 1, 2 y 3",
-        imagen: "./images/projects/entrega-IA.png",
+        imagen: "../images/projects/entrega-IA.png",
         alt: "Ilustración del repositorio de IA",
         descripcion: "Repositorio con las actividades de la semana 1, 2 y 3.",
         enlace: "https://github.com/kevinyepito/entrega-IA-riwi"
@@ -16,7 +16,7 @@ const proyectosIA = [
         categoria: "Proyecto grupal",
         tipo: "Grupal",
         semana: "Sin especificar",
-        imagen: "./images/projects/biblioweb-IA.png",
+        imagen: "../images/projects/biblioweb-IA.png",
         alt: "Ilustración del proyecto Biblioweb IA",
         descripcion: "Página hecha con IA, malas prácticas y vibecoding.",
         enlace: "https://bibliowise-reading-companion.lovable.app/"
