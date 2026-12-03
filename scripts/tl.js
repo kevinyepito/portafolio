@@ -1,4 +1,7 @@
-const proyectosTL = [
+const sectionIndividual = document.querySelector('#individual')
+const setionGrupal = document.querySelector('#grupal')
+
+const proyectosIndividuales = [
 
     // =========================
     // INDIVIDUALES - SEMANA 1
@@ -37,9 +40,6 @@ const proyectosTL = [
         enlace: "https://github.com/kevinyepito/comandos-linux"
     },
 
-    // =========================
-    // INDIVIDUALES - SEMANA 2
-    // =========================
 
     {
         titulo: "Librería de botones",
@@ -63,9 +63,7 @@ const proyectosTL = [
         enlace: "https://kevinyepito.github.io/start-bootstrap/"
     },
 
-    // =========================
-    // INDIVIDUALES - SEMANA 3
-    // =========================
+
 
     {
         titulo: "KFC menú",
@@ -76,12 +74,11 @@ const proyectosTL = [
         alt: "Ilustración del menú de KFC",
         descripcion: "Recrear el menú de KFC y la opción de cambiar de tema claro y oscuro con JavaScript.",
         enlace: "https://kevinyepito.github.io/kfc-menu/"
-    },
+    }
 
-    // =========================
-    // GRUPALES
-    // =========================
+];
 
+const proyectosGrupales = [
     {
         titulo: "Biblioteca Biblioweb",
         categoria: "Actividades TL",
@@ -92,5 +89,83 @@ const proyectosTL = [
         descripcion: "Página para visualizar el catálogo de una biblioteca.",
         enlace: "https://c8-orion.github.io/libreria_bootstrap/"
     }
+]
 
-];
+
+proyectosIndividuales.forEach(proyecto => {
+sectionIndividual.innerHTML = proyectosIndividuales.map(proyecto => 
+`<div class="col-12 col-md-6 col-lg-4 mb-4">
+
+            <div class="card h-100">
+
+                <img 
+                    src="${proyecto.imagen}" 
+                    class="card-img-top img-fluid"
+                    alt="${proyecto.alt}"
+                >
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        ${proyecto.titulo}
+                    </h5>
+
+                    <p class="card-text">
+                        ${proyecto.descripcion}
+                    </p>
+
+                    <a 
+                        href="${proyecto.enlace}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary"
+                    >
+                        Ver proyecto
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    `
+).join("")
+});
+
+proyectosGrupales.forEach(proyecto => {
+    setionGrupal.innerHTML = proyectosGrupales.map(proyecto => `<div class="col-12 col-md-6 col-lg-4 mb-4">
+
+            <div class="card h-100">
+
+                <img 
+                    src="${proyecto.imagen}" 
+                    class="card-img-top img-fluid"
+                    alt="${proyecto.alt}"
+                >
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        ${proyecto.titulo}
+                    </h5>
+
+                    <p class="card-text">
+                        ${proyecto.descripcion}
+                    </p>
+
+                    <a 
+                        href="${proyecto.enlace}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary"
+                    >
+                        Ver proyecto
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    `).join("")
+})

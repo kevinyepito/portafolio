@@ -1,3 +1,5 @@
+const section = document.querySelector('.row')
+
 const proyectosDesarrollo = [
 
     // =========================
@@ -42,3 +44,36 @@ const proyectosDesarrollo = [
     }
 
 ];
+
+
+proyectosDesarrollo.forEach(proyecto => {
+    section.innerHTML = proyectosDesarrollo.map(proyecto => 
+        `
+    <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+
+            <img src="${proyecto.imagen}" 
+                 class="card-img-top"
+                 alt="${proyecto.alt}">
+
+            <div class="card-body">
+                <h5 class="card-title">${proyecto.titulo}</h5>
+
+                <p class="card-text">
+                    ${proyecto.descripcion}
+                </p>
+
+                <a href="${proyecto.enlace}"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary">
+                    Ver proyecto
+                </a>
+            </div>
+
+        </div>
+    </div>
+`).join('');
+
+    
+});
