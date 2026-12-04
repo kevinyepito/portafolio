@@ -19,13 +19,14 @@ const proyectosIA = [
         imagen: "../images/projects/biblioweb-IA.png",
         alt: "Ilustración del proyecto Biblioweb IA",
         descripcion: "Página hecha con IA, malas prácticas y vibecoding.",
-        enlace: "https://bibliowise-reading-companion.lovable.app/"
+        enlace: "https://bibliowise-reading-companion.lovable.app/",
+        repositorio: "https://github.com/c8-orion/biblioweb"
     }
 ];
 
-proyectosIA.forEach(proyecto => {
+function mostrarProyectos(proyectos, seccion) {
 
-    section.innerHTML += `
+    seccion.innerHTML = proyectos.map(proyecto => `
         <div class="col-12 col-md-6 col-lg-4 mb-4">
 
             <div class="card h-100">
@@ -36,7 +37,7 @@ proyectosIA.forEach(proyecto => {
                     alt="${proyecto.alt}"
                 >
 
-                <div class="card-body">
+                <div class="card-body d-flex flex-column">
 
                     <h5 class="card-title">
                         ${proyecto.titulo}
@@ -46,20 +47,36 @@ proyectosIA.forEach(proyecto => {
                         ${proyecto.descripcion}
                     </p>
 
-                    <a 
-                        href="${proyecto.enlace}"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn btn-primary"
-                    >
-                        Ver proyecto
-                    </a>
+                    <div class="d-flex gap-2 flex-wrap mt-auto">
+
+                        <a 
+                            href="${proyecto.enlace}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-primary"
+                        >
+                            Ver proyecto
+                        </a>
+
+                        ${proyecto.repositorio ? `
+                            <a 
+                                href="${proyecto.repositorio}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-secondary"
+                            >
+                                Ver repositorio
+                            </a>
+                        ` : ''}
+
+                    </div>
 
                 </div>
 
             </div>
 
         </div>
-    `;
+    `).join("");
+}
 
-});
+mostrarProyectos(proyectosIA, section);
